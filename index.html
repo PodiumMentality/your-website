@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podium Mentality - High Performance Coaching</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        .brand-navy { background-color: #0A1026; }
+        .brand-red { background-color: #E62429; }
+        .brand-silver { background-color: #C7CCD6; }
+        .brand-graphite { background-color: #2A2F3A; }
+        
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Custom animations */
+        .hover-glow:hover { box-shadow: 0 0 20px rgba(230, 36, 41, 0.3); }
+    </style>
+</head>
+<body class="brand-navy text-white">
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur bg-[rgba(10,16,38,0.7)] border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+            <!-- Logo -->
+            <div class="flex items-center gap-3 h-9">
+                <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" class="shrink-0">
+                    <rect x="0" y="16" width="10" height="20" fill="#E62429" rx="2" />
+                    <rect x="12" y="8" width="10" height="28" fill="#E62429" rx="2" />
+                    <rect x="24" y="0" width="10" height="36" fill="#E62429" rx="2" />
+                </svg>
+                <div class="leading-tight">
+                    <span class="block text-white font-extrabold tracking-tight text-xl md:text-2xl">PODIUM</span>
+                    <span class="block text-white/90 font-extrabold tracking-tight text-xl md:text-2xl">MENTALITY</span>
+                </div>
+            </div>
+            
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center">
+                <a href="#about" class="text-slate-200/90 hover:text-white transition-colors px-3 py-2 rounded-lg text-sm">About</a>
+                <a href="#services" class="text-slate-200/90 hover:text-white transition-colors px-3 py-2 rounded-lg text-sm">Services</a>
+                <a href="#approach" class="text-slate-200/90 hover:text-white transition-colors px-3 py-2 rounded-lg text-sm">Our Formula</a>
+                <a href="#credentials" class="text-slate-200/90 hover:text-white transition-colors px-3 py-2 rounded-lg text-sm">Credentials</a>
+                <a href="#contact" class="text-slate-200/90 hover:text-white transition-colors px-3 py-2 rounded-lg text-sm">Contact</a>
+            </nav>
+            
+            <!-- CTA Button -->
+            <a href="#contact" class="md:inline-flex hidden items-center gap-2 bg-white text-[#0A1026] font-semibold px-4 py-2 rounded-2xl shadow-sm hover:shadow-md transition">
+                Start a Project <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+        <!-- Background Effects -->
+        <div class="absolute inset-0" aria-hidden="true">
+            <div class="absolute -top-40 -right-24 w-[36rem] h-[36rem] rounded-full blur-3xl opacity-20 brand-red"></div>
+            <div class="absolute -bottom-40 -left-24 w-[32rem] h-[32rem] rounded-full blur-3xl opacity-20 brand-silver"></div>
+        </div>
+        
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <!-- Logo -->
+                <div class="flex items-center gap-3 h-12 mb-6">
+                    <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" class="shrink-0">
+                        <rect x="0" y="16" width="10" height="20" fill="#E62429" rx="2" />
+                        <rect x="12" y="8" width="10" height="28" fill="#E62429" rx="2" />
+                        <rect x="24" y="0" width="10" height="36" fill="#E62429" rx="2" />
+                    </svg>
+                    <div class="leading-tight">
+                        <span class="block text-white font-extrabold tracking-tight text-xl md:text-2xl">PODIUM</span>
+                        <span class="block text-white/90 font-extrabold tracking-tight text-xl md:text-2xl">MENTALITY</span>
+                    </div>
+                </div>
+                
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-tight">
+                    A High-Performance Formula
+                </h1>
+                <p class="mt-5 text-lg text-slate-200/90 max-w-xl">
+                    Leadership & human performance coaching built on elite experience from Formula 1, esports, football, and rugby — underpinned by psychology and player care. We help leaders and teams perform when it matters most.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="mt-8 flex flex-wrap items-center gap-3">
+                    <a href="#contact" class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-semibold px-5 py-3 rounded-2xl shadow-md transition hover-glow">
+                        Book a Discovery Call <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#services" class="inline-flex items-center gap-2 border border-white/20 hover:border-white/40 text-white/90 font-semibold px-5 py-3 rounded-2xl transition">
+                        Explore Services
+                    </a>
+                </div>
+                
+                <!-- Credentials -->
+                <div class="mt-6 flex items-center gap-4 text-slate-300/80">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span class="text-sm">Psychology degree • Player Care qualified • Values-driven • Lifelong learning</span>
+                </div>
+            </div>
+            
+            <!-- Hero Cards -->
+            <div class="relative">
+                <div class="rounded-3xl bg-gradient-to-br from-white/10 to-white/5 border border-white/10 p-6 md:p-8 shadow-2xl">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-black/20 rounded-2xl p-4 border border-white/10">
+                            <i data-lucide="target" class="w-6 h-6 mb-2"></i>
+                            <p class="font-semibold">Clarity</p>
+                            <p class="text-sm text-slate-300/90">Define vision, values & goals.</p>
+                        </div>
+                        <div class="bg-black/20 rounded-2xl p-4 border border-white/10">
+                            <i data-lucide="brain" class="w-6 h-6 mb-2"></i>
+                            <p class="font-semibold">Mindset</p>
+                            <p class="text-sm text-slate-300/90">Train focus, resilience, habits.</p>
+                        </div>
+                        <div class="bg-black/20 rounded-2xl p-4 border border-white/10">
+                            <i data-lucide="users" class="w-6 h-6 mb-2"></i>
+                            <p class="font-semibold">Leadership</p>
+                            <p class="text-sm text-slate-300/90">Coach influence & culture.</p>
+                        </div>
+                        <div class="bg-black/20 rounded-2xl p-4 border border-white/10">
+                            <i data-lucide="gauge" class="w-6 h-6 mb-2"></i>
+                            <p class="font-semibold">Performance</p>
+                            <p class="text-sm text-slate-300/90">Build repeatable systems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white text-slate-900">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-12 gap-10 items-center">
+            <div class="md:col-span-7">
+                <p class="uppercase tracking-widest text-xs font-semibold text-slate-500 mb-3">About</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight">Where mindset meets performance.</h2>
+                <p class="mt-5 text-lg text-slate-700">
+                    Podium Mentality blends elite sport insight with organizational leadership. With experience across Formula 1, esports, football and rugby, and formal training in psychology and player care, we coach individuals and teams to unlock potential, build high-performance cultures, and deliver measurable results.
+                </p>
+            </div>
+            <div class="md:col-span-5">
+                <div class="rounded-3xl border border-slate-200 p-6">
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mt-0.5"></i>
+                            <span class="text-slate-700">Formula 1 mindset & operations insight</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mt-0.5"></i>
+                            <span class="text-slate-700">Esports, football & rugby performance environments</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mt-0.5"></i>
+                            <span class="text-slate-700">Psychology degree • Player Care qualified</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mt-0.5"></i>
+                            <span class="text-slate-700">Values-driven, evidence-based methods</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="brand-navy">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+            <p class="uppercase tracking-widest text-xs font-semibold text-slate-300/70 mb-3">Services</p>
+            <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight">Coaching for leaders, teams & athletes.</h2>
+            <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="rounded-3xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+                    <i data-lucide="trophy" class="w-7 h-7 mb-3"></i>
+                    <h3 class="font-bold text-xl">Executive & Leadership Coaching</h3>
+                    <p class="text-slate-200/90">1:1 programs to elevate clarity, influence & decision-making.</p>
+                </div>
+                <div class="rounded-3xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+                    <i data-lucide="users" class="w-7 h-7 mb-3"></i>
+                    <h3 class="font-bold text-xl">Team Performance Coaching</h3>
+                    <p class="text-slate-200/90">Build trust, alignment and world-class ways of working.</p>
+                </div>
+                <div class="rounded-3xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+                    <i data-lucide="rocket" class="w-7 h-7 mb-3"></i>
+                    <h3 class="font-bold text-xl">Athlete & Esports Coaching</h3>
+                    <p class="text-slate-200/90">Mindset, routines and pressure-ready performance.</p>
+                </div>
+                <div class="rounded-3xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+                    <i data-lucide="line-chart" class="w-7 h-7 mb-3"></i>
+                    <h3 class="font-bold text-xl">Culture & Workshop Programs</h3>
+                    <p class="text-slate-200/90">Design and embed high-performance cultures that last.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section id="approach" class="bg-white text-slate-900">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+            <p class="uppercase tracking-widest text-xs font-semibold text-slate-500 mb-3">Our Formula</p>
+            <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight">The Podium Formula</h2>
+            <p class="mt-4 text-lg text-slate-700 max-w-3xl">
+                A simple, repeatable system to move from insight to impact. We co-design outcomes, then coach the behaviours and systems that sustain them.
+            </p>
+            <div class="mt-10 grid md:grid-cols-4 gap-5">
+                <div class="rounded-3xl border border-slate-200 p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">1</div>
+                        <i data-lucide="target" class="w-5 h-5 text-red-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl">Assess</h3>
+                    <p class="text-slate-700">Diagnose goals, values & current performance.</p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">2</div>
+                        <i data-lucide="users" class="w-5 h-5 text-red-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl">Align</h3>
+                    <p class="text-slate-700">Set strategy, roles & standards.</p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">3</div>
+                        <i data-lucide="brain" class="w-5 h-5 text-red-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl">Activate</h3>
+                    <p class="text-slate-700">Train mindset, skills & routines.</p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">4</div>
+                        <i data-lucide="line-chart" class="w-5 h-5 text-red-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl">Advance</h3>
+                    <p class="text-slate-700">Measure, refine & scale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section id="credentials" class="bg-gradient-to-b from-[#0A1026] to-[#141A33] text-white">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+            <p class="uppercase tracking-widest text-xs font-semibold text-slate-300/70 mb-3">Credentials</p>
+            <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight">Elite backgrounds. Human focus.</h2>
+            <div class="mt-8 grid md:grid-cols-3 gap-6">
+                <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+                    <h3 class="font-bold text-xl mb-1">Elite Sport Experience</h3>
+                    <p class="text-slate-200/90">Formula 1, esports, football & rugby performance environments.</p>
+                </div>
+                <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+                    <h3 class="font-bold text-xl mb-1">Psychology & Player Care</h3>
+                    <p class="text-slate-200/90">Evidence-based methods with a people-first approach.</p>
+                </div>
+                <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+                    <h3 class="font-bold text-xl mb-1">Values-Driven Growth</h3>
+                    <p class="text-slate-200/90">Lifelong learning, integrity and sustainable results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-white text-slate-900">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+            <p class="uppercase tracking-widest text-xs font-semibold text-slate-500 mb-3">Contact</p>
+            <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight">Let's build your high-performance plan.</h2>
+            <p class="mt-3 text-lg text-slate-700 max-w-2xl">Tell us about your goals and we'll suggest a bespoke programme. Prefer email or a quick call? Use the links below.</p>
+
+            <div class="mt-8 grid md:grid-cols-3 gap-6">
+                <a href="mailto:hello@podiummindset.co" class="rounded-3xl border border-slate-200 p-6 hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center">
+                        <i data-lucide="mail" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold">Email</div>
+                        <div class="text-slate-600">hello@podiummindset.co</div>
+                    </div>
+                </a>
+                <a href="tel:+440000000000" class="rounded-3xl border border-slate-200 p-6 hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold">Phone</div>
+                        <div class="text-slate-600">+44 (0)00 0000 0000</div>
+                    </div>
+                </a>
+                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="rounded-3xl border border-slate-200 p-6 hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold">LinkedIn</div>
+                        <div class="text-slate-600">Connect with Podium Mentality</div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5">
+                <input class="w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-500" placeholder="Full name" id="fullName">
+                <input class="w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-500" placeholder="Email address" type="email" id="email">
+                <input class="w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-500 md:col-span-2" placeholder="Company / Team (optional)" id="company">
+                <textarea class="w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-500 md:col-span-2" placeholder="What would you like to achieve?" rows="5" id="message"></textarea>
+                <button onclick="sendEnquiry()" class="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-500 text-white font-semibold px-6 py-3 rounded-2xl shadow-md transition md:col-span-2 hover-glow">
+                    Send Enquiry <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="brand-navy border-t border-white/10">
+        <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+            <!-- Logo -->
+            <div class="flex items-center gap-3 h-8">
+                <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" class="shrink-0">
+                    <rect x="0" y="16" width="10" height="20" fill="#E62429" rx="2" />
+                    <rect x="12" y="8" width="10" height="28" fill="#E62429" rx="2" />
+                    <rect x="24" y="0" width="10" height="36" fill="#E62429" rx="2" />
+                </svg>
+                <div class="leading-tight">
+                    <span class="block text-white font-extrabold tracking-tight text-xl md:text-2xl">PODIUM</span>
+                    <span class="block text-white/90 font-extrabold tracking-tight text-xl md:text-2xl">MENTALITY</span>
+                </div>
+            </div>
+            <p class="text-sm text-slate-300/80">© <span id="currentYear"></span> Podium Mentality. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Contact form handler
+        function sendEnquiry() {
+            const name = document.getElementById('fullName').value;
+            const email = document.getElementById('email').value;
+            const company = document.getElementById('company').value;
+            const message = document.getElementById('message').value;
+            
+            if (!name || !email || !message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Here you would typically send to a backend service
+            // For now, just show a success message
+            alert('Thanks! We\'ll be in touch soon.');
+            
+            // Clear form
+            document.getElementById('fullName').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('company').value = '';
+            document.getElementById('message').value = '';
+        }
+        
+        // Smooth scroll for navigation links (enhanced)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
